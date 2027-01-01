@@ -1,0 +1,29 @@
+<!-- Demonstrate var, let, and const using the Student Marks Management scenario. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A1</title>
+</head>
+
+<body>
+    <script>
+        var a = 10;//function scope , re-declare , reassign
+        function abc() {
+            let b = 20;//block scop , no re-declare , reassign
+            const c = 30;//block scop , no re-declare , no reassign
+            document.write("inside function a = ", a, "\n");
+            document.write("inside function b = ", b, "\n");
+            document.write("inside function c = ", c, "\n");
+        }
+        abc();
+        document.write("outside function a = ", a, "\n");
+        // document.write("outside function b = ", b, "\n");
+        // document.write("outside function c = ", c, "\n");
+
+    </script>
+</body>
+
+</html>

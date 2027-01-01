@@ -1,0 +1,23 @@
+<!-- Use filter() to find all students scoring > 85 and find() to get the first student 
+scoring > 85 from [85, 92, 78, 90, 88]. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C11</title>
+</head>
+
+<body>
+    <script>
+        let studentMark = [85, 82, 92, 78, 90, 88]
+        let above_85 = studentMark.filter((temp) => temp > 85);
+        console.log(above_85);
+
+        let first_above_85 = studentMark.find((temp) => temp > 85);
+        console.log(first_above_85);
+    </script>
+</body>
+
+</html>

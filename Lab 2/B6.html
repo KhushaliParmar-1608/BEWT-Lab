@@ -1,0 +1,22 @@
+<!-- Use the rest parameter (...) in a function to accept multiple numbers and display all 
+received arguments. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B6</title>
+</head>
+
+<body>
+    <script>
+        function abc(...temp) {
+            console.log("Number of perametar is ", temp.length);
+            console.log(temp);
+        }
+        abc(10, 20, 30, 40, 50, 60, 70)
+    </script>
+</body>
+
+</html>
